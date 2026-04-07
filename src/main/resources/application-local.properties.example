@@ -1,0 +1,2 @@
+# Copy to application-local.properties in this folder (gitignored) to override secrets locally.
+# spring.datasource.password=your_password_here
